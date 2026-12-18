@@ -1,0 +1,8 @@
+# Python 3.10. All permissive licenses; the only ML model is LightGBM (MIT), well under 8B parameters.
+lightgbm==4.7.0        # MIT
+rapidfuzz==3.14.5      # MIT
+pyarrow==25.0.1        # Apache-2.0
+pandas==2.3.3          # BSD-3-Clause
+numpy==2.2.6           # BSD-3-Clause
+scipy==1.15.3          # BSD-3-Clause
+scikit-learn==1.7.2    # BSD-3-Clause
